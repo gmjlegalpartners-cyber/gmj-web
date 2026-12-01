@@ -167,15 +167,21 @@
       if (!data.length) return;
 
       if (sumEl) {
+        /* Resumen: 1) dato en vivo de la API si está; 2) config real del
+           perfil (window.GMJ_REVIEWS_META, ej. 5.0 · 85) para no depender
+           de la API; 3) último recurso, calculado de las reseñas cargadas. */
+        var cfg = window.GMJ_REVIEWS_META || {};
         var avg =
           meta && meta.rating
             ? Number(meta.rating).toFixed(1)
-            : (
-                data.reduce(function (s, r) {
-                  return s + r.rating;
-                }, 0) / data.length
-              ).toFixed(1);
-        var count = meta && meta.total ? meta.total : data.length;
+            : cfg.rating
+              ? Number(cfg.rating).toFixed(1)
+              : (
+                  data.reduce(function (s, r) {
+                    return s + r.rating;
+                  }, 0) / data.length
+                ).toFixed(1);
+        var count = meta && meta.total ? meta.total : (cfg.total || data.length);
         sumEl.innerHTML =
           '<span class="big">' + avg + '</span>' +
           '<span class="stars" aria-hidden="true">★★★★★</span>' +

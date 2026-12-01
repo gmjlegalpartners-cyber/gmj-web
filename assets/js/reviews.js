@@ -39,8 +39,44 @@ window.GMJ_REVIEWS_EXCLUIR = [
 window.GMJ_REVIEWS_URL =
   'https://www.google.com/maps/place/GMJ+Abogados+-+REGISTRO+DE+MARCAS/@-38.45155,-63.5989957,4z/data=!3m1!4b1!4m6!3m5!1s0x8ae2a82eff339bd7:0xd806241bc212b4cb!8m2!3d-38.45155!4d-63.5989957!16s%2Fg%2F11xvdwn103?entry=ttu';
 
+/* Resumen real del perfil (rating y total de reseñas en Google).
+   Se usa como fuente del "5.0 · 85 reseñas" SIN depender de la API
+   (que a veces se queda sin cuota). Actualizar el total cuando crezca. */
+window.GMJ_REVIEWS_META = { rating: 5.0, total: 85 };
+
 window.GMJ_REVIEWS = [
   /* ---------- Recuperación de cuentas (se muestran primero) ---------- */
+  /* --- Nuevas (dic/2026), copiadas textuales del perfil --- */
+  {
+    name: 'Jorge Torres',
+    rating: 5,
+    text: 'Recuperaron mi cuenta de más de 140k seguidores ❤️ súper recomendados desde México',
+  },
+  {
+    name: 'Raschiani Perfumería',
+    rating: 5,
+    text: 'Recuperamos cuenta con 47 mil seguidores ! Parecía imposible y nos acompañaron con una gestión impecable y admirable , son extremadamente humanos e impecables para accionar , les voy a agradecer toda mi vida! Gracias 🙏',
+  },
+  {
+    name: 'Rodrigo Javier Parola',
+    rating: 5,
+    text: 'Son unos genios!! Cuando ya daba por perdida mi cuenta con más de 30 mil seguidores y clientes. Tuve la suerte de conocerlos por recomendación y me lograron recuperar la cuenta. Excelente servicio 🫡',
+  },
+  {
+    name: 'Fernando Daniel Benitez',
+    rating: 5,
+    text: 'Dejo esta reseña soy el dueño de Arabia Perfum fui perjudicado con el bloqueo de nuestra red social IVO nos representó ante meta y la empresa denunciante , luego de varias audiencias logramos recuperar nuestra cuenta !!',
+  },
+  {
+    name: 'Horacio Vecino',
+    rating: 5,
+    text: 'Gracias! Cuenta recuperada después de 2 meses ✋😌🤚',
+  },
+  {
+    name: 'Itandehui Reyes Vazquez',
+    rating: 5,
+    text: 'Me ayudaron a recuperar mi cuenta luego de estar 3 meses de estar inhabilitada. Ivo muy profesional y siempre atento. Recomendable 100%',
+  },
   {
     name: 'priscila aguirres',
     rating: 5,
@@ -73,6 +109,17 @@ window.GMJ_REVIEWS = [
   },
 
   /* ---------- Generales y de marcas (van después) ---------- */
+  /* --- Nuevas (dic/2026) --- */
+  {
+    name: 'Ivan Rios',
+    rating: 5,
+    text: 'Súper atentos, gracias chicos!',
+  },
+  {
+    name: 'Ramiro Palma',
+    rating: 5,
+    text: 'Excelente servicio!',
+  },
   {
     name: 'Beto Camacho',
     rating: 5,
