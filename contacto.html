@@ -35,7 +35,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/styles.css?v=4">
 
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"LegalService","@id":"https://gmj-abogados.com.ar/#estudio","name":"GMJ Legal Partners","description":"Estudio jurídico argentino especializado en derecho digital: recuperación de cuentas de Instagram y Facebook hackeadas, bloqueadas o suspendidas, suplantación de identidad, reputación online y registro de marcas.","url":"https://gmj-abogados.com.ar/","telephone":"+5491173721488","email":"contacto@gmj-abogados.com.ar","image":"https://gmj-abogados.com.ar/logo.jpeg","logo":"https://gmj-abogados.com.ar/logo.jpeg","priceRange":"$$","address":{"@type":"PostalAddress","addressLocality":"Buenos Aires","addressCountry":"AR"},"areaServed":{"@type":"Country","name":"Argentina"},"availableLanguage":"es-AR","sameAs":["https://www.instagram.com/gmj.abogados/","https://www.youtube.com/@RecuperarCuentaInstagram"],"aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","reviewCount":"52","bestRating":"5"},"founder":[{"@type":"Person","name":"Ivo Julián","jobTitle":"Socio fundador"},{"@type":"Person","name":"Nazareno Gómez Melé","jobTitle":"Socio fundador"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LegalService","@id":"https://gmj-abogados.com.ar/#estudio","name":"GMJ Legal Partners","description":"Estudio jurídico argentino especializado en derecho digital: recuperación de cuentas de Instagram y Facebook hackeadas, bloqueadas o suspendidas, suplantación de identidad, reputación online y registro de marcas.","url":"https://gmj-abogados.com.ar/","telephone":"+5491173721488","email":"contacto@gmj-abogados.com.ar","image":"https://gmj-abogados.com.ar/logo.jpeg","logo":"https://gmj-abogados.com.ar/logo.jpeg","priceRange":"$$","address":{"@type":"PostalAddress","addressLocality":"Buenos Aires","addressCountry":"AR"},"areaServed":{"@type":"Country","name":"Argentina"},"availableLanguage":"es-AR","sameAs":["https://www.instagram.com/gmj.abogados/","https://www.youtube.com/@RecuperarCuentaInstagram"],"aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","reviewCount":"85","bestRating":"5"},"founder":[{"@type":"Person","name":"Ivo Julián","jobTitle":"Socio fundador"},{"@type":"Person","name":"Nazareno Gómez Melé","jobTitle":"Socio fundador"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://gmj-abogados.com.ar/"},{"@type":"ListItem","position":2,"name":"Contacto","item":"https://gmj-abogados.com.ar/contacto.html"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿La consulta inicial tiene costo?","acceptedAnswer":{"@type":"Answer","text":"No. Evaluamos tu caso, te damos un diagnóstico honesto y un presupuesto claro sin cargo. Recién ahí decidís si querés avanzar."}},{"@type":"Question","name":"¿En cuánto tiempo responden?","acceptedAnswer":{"@type":"Answer","text":"Respondemos a la brevedad en horario laboral, normalmente el mismo día. Si tu caso es urgente, escribinos directamente por WhatsApp."}},{"@type":"Question","name":"¿Atienden en todo el país?","acceptedAnswer":{"@type":"Answer","text":"Sí. Trabajamos de forma remota con clientes de toda la Argentina: WhatsApp, correo y videollamada."}},{"@type":"Question","name":"¿Necesito ir presencialmente al estudio?","acceptedAnswer":{"@type":"Answer","text":"No es necesario. Todo el proceso se puede hacer a distancia. Si preferís una reunión presencial en Buenos Aires, la coordinamos."}}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ContactPage","name":"Contacto — GMJ Legal Partners","url":"https://gmj-abogados.com.ar/contacto.html","about":{"@id":"https://gmj-abogados.com.ar/#estudio"}}</script>
@@ -46,6 +46,7 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-8FSK6ER86Z');
+  gtag('config', 'AW-18309928407');
 </script>
 </head>
 <body>
@@ -234,5 +235,15 @@
 <!-- Los datos (reseñas, videos) van ANTES de main.js: main.js los consume al arrancar -->
 <script src="assets/js/contact.js?v=2"></script>
 <script src="assets/js/main.js?v=4"></script>
+<!-- Google Ads: conversión "Clic en WhatsApp" -->
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  document.querySelectorAll('a[href*="wa.me"]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      gtag('event', 'conversion', {'send_to': 'AW-18309928407/rSJECL_o4cQdENer7ZpE'});
+    });
+  });
+});
+</script>
 </body>
 </html>
