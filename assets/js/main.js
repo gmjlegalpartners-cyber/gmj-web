@@ -153,6 +153,8 @@
       var out = [];
       apiList.concat(curadas).forEach(function (r) {
         if (!r || !r.text) return;
+        /* Solo se destacan reseñas de 5 estrellas (la API puede traer otras) */
+        if ((Number(r.rating) || 0) < 5) return;
         if (estaExcluida(r)) return;
         var k = clave(r);
         if (vistas[k]) return;
